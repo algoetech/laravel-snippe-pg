@@ -1,11 +1,11 @@
 {
-    "name": "snippe/laravel-snippe-pg",
+    "name": "tairocruiz/laravel-snippe-pg",
     "description": "A Laravel package for Snippe Payment Gateway integration.",
     "type": "library",
     "license": "MIT",
     "authors": [
         {
-            "name": "ALBA"
+            "name": "Aman S. Tairo"
         }
     ],
     "require": {

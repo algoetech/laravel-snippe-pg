@@ -7,7 +7,7 @@ A Laravel package for integrating the Snippe Payment Gateway.
 You can install the package via composer:
 
 ```bash
-composer require snippe/laravel-snippe-pg
+composer require tairocruiz/laravel-snippe-pg
 ```
 
 If you are developing locally, add the local path to your project's `composer.json`:
