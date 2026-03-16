@@ -1,0 +1,33 @@
+{
+    "name": "snippe/laravel-snippe-pg",
+    "description": "A Laravel package for Snippe Payment Gateway integration.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "ALBA"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "illuminate/support": "^8.0|^9.0|^10.0|^11.0",
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Snippe\\LaravelSnippePg\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Snippe\\LaravelSnippePg\\SnippeServiceProvider"
+            ],
+            "aliases": {
+                "Snippe": "Snippe\\LaravelSnippePg\\Facades\\Snippe"
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
